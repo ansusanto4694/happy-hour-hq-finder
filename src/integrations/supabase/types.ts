@@ -21,6 +21,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           business_name: string
           created_at?: string
@@ -47,6 +48,7 @@ export type Database = {
           removed_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           added_at?: string
           carousel_id: string
@@ -104,6 +106,7 @@ export type Database = {
           slug: string
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           category_type?: string
           created_at?: string | null
@@ -150,6 +153,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount_cents: number
           created_at?: string
@@ -190,6 +194,7 @@ export type Database = {
           id: string
           menu_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -240,6 +245,7 @@ export type Database = {
           valid_from: string | null
           valid_until: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           day_of_week?: number | null
@@ -309,6 +315,7 @@ export type Database = {
           verified_at: string | null
           verified_by: string | null
         }
+        ComputedFields: never
         Insert: {
           category_tags?: string[] | null
           created_at?: string
@@ -391,6 +398,7 @@ export type Database = {
           merchant_id: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -431,6 +439,7 @@ export type Database = {
           step_order: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string
           created_at?: string
@@ -499,6 +508,7 @@ export type Database = {
           verified_at: string | null
           verified_by: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -572,6 +582,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -608,6 +619,7 @@ export type Database = {
           south_lat: number | null
           west_lng: number | null
         }
+        ComputedFields: never
         Insert: {
           canonical_city: string
           canonical_state: string
@@ -654,6 +666,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -724,6 +737,7 @@ export type Database = {
           website: string | null
           zip_code: string
         }
+        ComputedFields: never
         Insert: {
           business_id?: string | null
           city: string
@@ -807,6 +821,7 @@ export type Database = {
           id: string
           merchant_id: number
         }
+        ComputedFields: never
         Insert: {
           category_id: string
           created_at?: string | null
@@ -864,6 +879,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category_tags?: string[] | null
           city?: string | null
@@ -934,6 +950,7 @@ export type Database = {
           merchant_id: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fetched_at?: string | null
@@ -985,6 +1002,7 @@ export type Database = {
           store_id: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           day_of_week: number
@@ -1030,6 +1048,7 @@ export type Database = {
           reporter_email: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           additional_feedback?: string | null
           created_at?: string
@@ -1078,6 +1097,7 @@ export type Database = {
           store_id: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           end_time: string
@@ -1127,6 +1147,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1167,6 +1188,7 @@ export type Database = {
           review_id: string
           storage_path: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -1201,6 +1223,7 @@ export type Database = {
           rating: number
           review_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dimension: string
@@ -1236,6 +1259,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1298,6 +1322,7 @@ export type Database = {
           store_id: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           close_time: string
           created_at?: string
@@ -1344,6 +1369,7 @@ export type Database = {
           store_id: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           offer_id: string
@@ -1387,6 +1413,7 @@ export type Database = {
           phone_number: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -1416,6 +1443,7 @@ export type Database = {
           sitemap_url: string | null
           trigger_reason: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           google_status?: number | null
@@ -1453,6 +1481,7 @@ export type Database = {
           session_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           anonymous_user_id?: string | null
           carousel_id?: string | null
@@ -1535,6 +1564,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1590,6 +1620,7 @@ export type Database = {
           viewport_height: number | null
           viewport_width: number | null
         }
+        ComputedFields: never
         Insert: {
           anonymous_user_id?: string | null
           attribution_type?: string | null
@@ -1697,6 +1728,7 @@ export type Database = {
           store_id: number | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           end_time?: string | null
@@ -1742,6 +1774,7 @@ export type Database = {
           id: string | null
           last_name_initial: string | null
         }
+        ComputedFields: never
         Insert: {
           first_name?: string | null
           id?: string | null
@@ -1772,6 +1805,7 @@ export type Database = {
           website: string | null
           zip_code: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           created_at?: string | null
@@ -1823,17 +1857,17 @@ export type Database = {
         Returns: string
       }
       get_current_user_role: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: Database["public"]["Enums"]["app_role"]
       }
       get_distinct_event_session_ids: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           session_id: string
         }[]
       }
       get_orphaned_session_ids: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           session_id: string
         }[]
@@ -1865,9 +1899,12 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_admin: { Args: never; Returns: boolean }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_merchant_owner: { Args: { _merchant_id: number }; Returns: boolean }
-      maintain_user_events_partitions: { Args: never; Returns: undefined }
+      maintain_user_events_partitions: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       refresh_event_search_vectors: {
         Args: { target_event_id?: string }
         Returns: number
