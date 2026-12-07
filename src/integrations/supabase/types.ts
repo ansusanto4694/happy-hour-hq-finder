@@ -715,13 +715,17 @@ export type Database = {
           business_id: string | null
           city: string
           created_at: string
+          fsq_place_id: string | null
           geocoded_at: string | null
           id: number
+          instagram: string | null
           is_active: boolean
           latitude: number | null
           logo_url: string | null
           longitude: number | null
           neighborhood: string | null
+          osm_id: string | null
+          overture_id: string | null
           phone_number: string | null
           restaurant_name: string
           slug: string | null
@@ -742,13 +746,17 @@ export type Database = {
           business_id?: string | null
           city: string
           created_at?: string
+          fsq_place_id?: string | null
           geocoded_at?: string | null
           id?: number
+          instagram?: string | null
           is_active?: boolean
           latitude?: number | null
           logo_url?: string | null
           longitude?: number | null
           neighborhood?: string | null
+          osm_id?: string | null
+          overture_id?: string | null
           phone_number?: string | null
           restaurant_name: string
           slug?: string | null
@@ -768,13 +776,17 @@ export type Database = {
           business_id?: string | null
           city?: string
           created_at?: string
+          fsq_place_id?: string | null
           geocoded_at?: string | null
           id?: number
+          instagram?: string | null
           is_active?: boolean
           latitude?: number | null
           logo_url?: string | null
           longitude?: number | null
           neighborhood?: string | null
+          osm_id?: string | null
+          overture_id?: string | null
           phone_number?: string | null
           restaurant_name?: string
           slug?: string | null
@@ -852,6 +864,138 @@ export type Database = {
           {
             foreignKeyName: "merchant_categories_merchant_id_fkey"
             columns: ["merchant_id"]
+            isOneToOne: false
+            referencedRelation: "restaurants_public"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      merchant_discovery_jobs: {
+        Row: {
+          completed_at: string | null
+          created_at: string
+          created_by: string | null
+          error_message: string | null
+          filters: NonNullable<Json>
+          id: string
+          source: string
+          started_at: string | null
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          completed_at?: string | null
+          created_at?: string
+          created_by?: string | null
+          error_message?: string | null
+          filters?: NonNullable<Json>
+          id?: string
+          source?: string
+          started_at?: string | null
+          status?: string
+        }
+        Update: {
+          completed_at?: string | null
+          created_at?: string
+          created_by?: string | null
+          error_message?: string | null
+          filters?: NonNullable<Json>
+          id?: string
+          source?: string
+          started_at?: string | null
+          status?: string
+        }
+        Relationships: []
+      }
+      merchant_discovery_results: {
+        Row: {
+          address: string | null
+          categories: string[] | null
+          country: string | null
+          created_at: string
+          external_place_id: string
+          facebook_id: string | null
+          id: string
+          instagram: string | null
+          job_id: string
+          latitude: number | null
+          locality: string | null
+          longitude: number | null
+          name: string
+          persisted_merchant_id: number | null
+          postcode: string | null
+          raw_data: Json | null
+          region: string | null
+          review_status: string
+          source: string
+          tel: string | null
+          website: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          address?: string | null
+          categories?: string[] | null
+          country?: string | null
+          created_at?: string
+          external_place_id: string
+          facebook_id?: string | null
+          id?: string
+          instagram?: string | null
+          job_id: string
+          latitude?: number | null
+          locality?: string | null
+          longitude?: number | null
+          name: string
+          persisted_merchant_id?: number | null
+          postcode?: string | null
+          raw_data?: Json | null
+          region?: string | null
+          review_status?: string
+          source?: string
+          tel?: string | null
+          website?: string | null
+        }
+        Update: {
+          address?: string | null
+          categories?: string[] | null
+          country?: string | null
+          created_at?: string
+          external_place_id?: string
+          facebook_id?: string | null
+          id?: string
+          instagram?: string | null
+          job_id?: string
+          latitude?: number | null
+          locality?: string | null
+          longitude?: number | null
+          name?: string
+          persisted_merchant_id?: number | null
+          postcode?: string | null
+          raw_data?: Json | null
+          region?: string | null
+          review_status?: string
+          source?: string
+          tel?: string | null
+          website?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "merchant_discovery_results_job_id_fkey"
+            columns: ["job_id"]
+            isOneToOne: false
+            referencedRelation: "merchant_discovery_jobs"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "merchant_discovery_results_persisted_merchant_id_fkey"
+            columns: ["persisted_merchant_id"]
+            isOneToOne: false
+            referencedRelation: "Merchant"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "merchant_discovery_results_persisted_merchant_id_fkey"
+            columns: ["persisted_merchant_id"]
             isOneToOne: false
             referencedRelation: "restaurants_public"
             referencedColumns: ["id"]
